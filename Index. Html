@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Today's Date</title>
+
+    <!-- CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .date-box {
+            background: white;
+            padding: 30px 50px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        h1 {
+            margin-bottom: 10px;
+            color: #333;
+        }
+        p {
+            font-size: 22px;
+            color: #0077cc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HTML -->
+    <div class="date-box">
+        <h1>Today's Date</h1>
+        <p id="todayDate"></p>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        const today = new Date();
+
+        const day = today.getDate();
+        const month = today.getMonth() + 1; // months start from 0
+        const year = today.getFullYear();
+
+        document.getElementById("todayDate").innerHTML =
+            day + " / " + month + " / " + year;
+    </script>
+
+</body>
+</html>
